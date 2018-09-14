@@ -22,9 +22,9 @@ Main Features
 * User Interface
 * Menu
 * Tools
-** Unity/c#
-** Visual Studio
-** Github
-** Discord
+* Unity/c#
+* Visual Studio
+* Github
+* Discord
 
 -steven ramos edited 9/13/2018
