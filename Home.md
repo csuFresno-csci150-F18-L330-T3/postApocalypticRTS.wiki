@@ -22,7 +22,7 @@ Main Features
 * User Interface
 * Menu
 
-* Tools
+Tools
 * Unity/c#
 * Visual Studio
 * Github
