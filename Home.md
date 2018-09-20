@@ -29,3 +29,6 @@ Tools
 * Discord
 
 -steven ramos edited 9/13/2018
+<a href="#id_name" Name of Link>
+
+<a name="id_name" name of link>
