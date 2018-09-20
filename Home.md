@@ -1,3 +1,5 @@
+<a href="#id_name"> Name of Link </a>
+
 Welcome to the postApocalypticRTS wiki!
 
 Post-apocalyptic survival base management RTS Skynet 99
@@ -29,6 +31,6 @@ Tools
 * Discord
 
 -steven ramos edited 9/13/2018
-<a href="#id_name" Name of Link>
 
-<a name="id_name" name of link>
+
+<a name="id_name"/>
