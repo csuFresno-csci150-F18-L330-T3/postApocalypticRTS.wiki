@@ -4,7 +4,7 @@
 
 <a href="#goal"> 1. Goal </a>
 <br>
-<a href="#feat"> 2. Main Features/Tools </a>
+<a href="#feat"> 2. Main Features </a>
 <br>
 
 <a name="goal"/><h2>1. Goal</h2>
@@ -14,7 +14,7 @@ Our main goal with this project is to create a 2D real-time strategy game in uni
 <h3>1.2 Game Play Explanation</h3>
 This is where the game play explanation will go. 
 
-<a name="feat"/> <h2>2. Main Features/Tools</h2>
+<a name="feat"/> <h2>2. Main Features</h2>
 
 * RTS real-time strategy
 * 2D top-down-Real?
@@ -34,10 +34,6 @@ This is where the game play explanation will go.
 * User Interface
 * Menu
 
-Tools
-* Unity/c#
-* Visual Studio
-* Github
-* Discord
+
 
 
