@@ -1,6 +1,6 @@
-#### Welcome to the postApocalypticRTS wiki!
+### Welcome to the postApocalypticRTS wiki!
 
-#### Post-apocalyptic survival base management RTS Skynet 99
+### Post-apocalyptic survival base management RTS Skynet 99
 
 <a href="#goal"> 1. Goal </a>
 <br>
