@@ -1,4 +1,4 @@
-<a href="#id_name"> Name of Link </a>
+<a href="#id_name"> 1. Goal </a>
 
 Welcome to the postApocalypticRTS wiki!
 
