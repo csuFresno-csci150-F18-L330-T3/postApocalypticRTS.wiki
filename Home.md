@@ -1,4 +1,6 @@
 <a href="#id_name"> 1. Goal </a>
+<br>
+<a href="#id_name"> 2. Features </a>
 
 Welcome to the postApocalypticRTS wiki!
 
