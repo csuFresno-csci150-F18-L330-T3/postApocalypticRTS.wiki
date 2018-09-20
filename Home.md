@@ -1,12 +1,16 @@
-<a href="#id_name"> 1. Goal </a>
+#### Welcome to the postApocalypticRTS wiki!
+
+#### Post-apocalyptic survival base management RTS Skynet 99
+
+<a href="#goal"> 1. Goal </a>
 <br>
-<a href="#id_name"> 2. Features </a>
+<a href="#feat"> 2. Main Features </a>
+<br>
 
-Welcome to the postApocalypticRTS wiki!
+<a name="goal"/><h2>1. Goal</h2>
+Our main goal with this project is to create a 2D real-time strategy game in unity. The main game play will consist of base building/expansion, resource collecting, and surviving as long as possible against various hazards. Not only should the game be functional, but it should also be entertaining for the user and intuitive to interact with.  
 
-Post-apocalyptic survival base management RTS Skynet 99
-
-Main Features
+<a name="feat"/> <h2>2. Main Features</h2>
 
 * RTS real-time strategy
 * 2D top-down-Real?
@@ -35,4 +39,4 @@ Tools
 -steven ramos edited 9/13/2018
 
 
-<a name="id_name"/>
+
