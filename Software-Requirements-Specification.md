@@ -25,6 +25,11 @@ This wiki’s purpose is to define the requirements for the postApocalypticRTS d
 
 <a name="toc_1_2"></a>
 ## 1.2. Scope
+postApocalypticRTS is a 2D real time strategy (RTS) game designed to be run in a desktop environment. The minimal objective of the game is to simply outlive all other players in an unmanaged, free roam world. The game would ultimately return control back to its player base by allowing player’s to define how they want to play the game and what the end game is to them. The initial version of the game would be made freely available to everyone in order to help establish a loyal audience. Subsequent versions with bug fixes and added features would require players to purchase the game for a one-time fee.
+
+Gameplay revolves around the building and managing of player bases filled with interactive structures and character units. These bases will be expanded upon through resource collecting, unit training, and structural upgrades. Player versus player combat will take place through the use of soldier units that attack and defend. The environment will also pose hazards by randomly spawning zombie-like enemy units and through season-like changes.
+
+Users will interact with the world by pointing and clicking on world elements and through a dynamic menu-system that is specifically tailored to specific elements. The free roam world will be hosted on a local server. Player’s will join this world by connecting to the server as clients via an IP address and socket number.
 
 <a name="toc_1_3"></a>
 ## 1.3. Overview
