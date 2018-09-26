@@ -1,5 +1,5 @@
 # Table of contents
-* [1.1. Introduction](#toc_1)
+* [1. Introduction](#toc_1)
   * [1.1. Purpose](#toc_1_1)
   * [1.2. Scope](#toc_1_2)
   * [1.3. Overview](#toc_1_3)
@@ -21,12 +21,20 @@
 
 <a name="toc_1_1"></a>
 ## 1.1. Purpose
+This wiki’s purpose is to define the requirements for the postApocalypticRTS desktop game. It will give a complete description of the game, nonnegotiable requirements, and how the game will be implemented. The wiki is intended to give the client an impression of what to expect in the final product and to serve as a helpful guide in the development process.
 
 <a name="toc_1_2"></a>
 ## 1.2. Scope
 
 <a name="toc_1_3"></a>
 ## 1.3. Overview
+The remaining sections of this wiki include the game description, game requirements, development prioritization, and various development diagrams. The game description section will discuss the various components that would need implementing into the final product and that product’s user base. 
+
+The requirements section will detail exactly what needs to be implemented before the product can be deemed ready for release. Specific UI, functional, and non-functional requirements will be discussed.
+
+The prioritization section will discuss which of the project’s requirements take precedence and why. It will also give a brief overview of the project’s intended development timeline.
+
+The development diagrams section will depict any diagrams used for development that were not addressed in the previous sections. Such diagrams will include use case diagrams, and activity diagrams.
 
 <a name="toc_2"></a>
 # 2. Description
