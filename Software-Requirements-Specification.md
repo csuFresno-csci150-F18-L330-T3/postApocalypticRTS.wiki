@@ -120,6 +120,11 @@ This is where the game play explanation will go.
 * User Interface
 * Menu
 
-
+## Technology Stack
+## Game Development Platform: Unity
+## Language: C#
+## IDE: Visual Studio
+## Software Development Platform: GitHub
+## Communication: Discord
 
 
