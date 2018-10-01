@@ -102,23 +102,26 @@ This is where the game play explanation will go.
 
 <a name="feat"/> <h2>2. Main Features</h2>
 
-* RTS real-time strategy
-* 2D top-down-Real?
-* fast forward-time manipulation?
+* RTS: Real-Time Strategy
+* 2D Top-Down-Real
 * Base Management
-* Procedural Map Generation
 * Finite World
 * Goal => Survive as long as possible
-* Multiplayer
-* Bases/buildings
-* Enemies AI
-* Resources
-* Research
-* Events- good and bad?
-* database?
-* Weather
+* Persistent Multiplayer
+* Bases/Buildings
+* Collectible Resources
 * User Interface
-* Menu
+* Menu System
+
+<a name="feat"/> <h2>3. Additional Features</h2>
+
+* Random Events- Good and Bad
+* Database
+* Procedural Map Generation
+* Weather
+* Research Tree
+* Day and Night Cycle 
+* Enemy AI
 
 ## Technology Stack
 ## Game Development Platform: Unity
