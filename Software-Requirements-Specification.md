@@ -15,6 +15,7 @@
 * [5. Diagrams](#toc_5)
   * [5.1. Use Case](#toc_5_1)
   * [5.2. Activity](#toc_5_2)
+  * [5.3. Wireframe](#toc_5_3)
 
 <a name="toc_1"></a>
 # 1. Introduction
@@ -73,9 +74,11 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_5_1"></a>
 ## 5.1. Use Case
-
+![Case Diagram](https://cdn.discordapp.com/attachments/350453679255715862/496779396531748894/RTS_thing.png)
 <a name="toc_5_2"></a>
 ## 5.2. Activity
+<a name="toc_5_3"></a>
+## 5.3. Wireframe
 
 
 
