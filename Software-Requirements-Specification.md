@@ -6,6 +6,7 @@
 * [2. Description](#toc_2)
   * [2.1. Product Components](#toc_2_1)
   * [2.2. Users](#toc_2_2)
+  * [2.3. Technology Stack](#toc_2_3)
 * [3. Requirements](#toc_3)
   * [3.1. UI Requirements](#toc_3_1)
   * [3.2. Functional Requirements](#toc_3_2)
@@ -46,10 +47,38 @@ The development diagrams section will depict any diagrams used for development t
 # 2. Description
 
 <a name="toc_2_1"></a>
-## 2.1. Product Components
+# 2.1. Product Components
+#### <a name="feat"/> 2. Main Features
+* RTS: Real-Time Strategy
+* 2D Top-Down-Real
+* Base Management
+* Finite World
+* Goal => Survive as long as possible
+* Persistent Multiplayer
+* Bases/Buildings
+* Collectible Resources
+* User Interface
+* Menu System
+
+#### <a name="feat"/> 3. Additional Features
+* Random Events- Good and Bad
+* Database
+* Procedural Map Generation
+* Weather
+* Research Tree
+* Day and Night Cycle 
+* Enemy AI
 
 <a name="toc_2_2"></a>
 ## 2.2. Users
+<a name="toc_2_3"></a>
+## 2.3. Technology Stack
+* #### Game Development Platform: Unity
+* #### Language: C#
+* #### IDE: Visual Studio
+* #### Software Development Platform: GitHub
+* #### Communication: Discord
+
 
 <a name="toc_3"></a>
 # 3. Requirements
@@ -80,59 +109,3 @@ The development diagrams section will depict any diagrams used for development t
 <a name="toc_5_3"></a>
 ## 5.3. Wireframe
 [[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/gameScreen.PNG|alt=gameScreen]]
-    
-
-
-
-
-# 
-# 
-# 
-# 
-# 
-# [ OLD MATERIAL TO BE TRANSFERRED ]
-
-<a href="#goal"> 1. Goal </a>
-<br>
-<a href="#feat"> 2. Main Features </a>
-<br>
-
-## 1. Introduction
-
-Our main goal with this project is to create a 2D real-time strategy game in unity. The main game play will consist of base building/expansion, resource collecting, and surviving as long as possible against various hazards. Not only should the game be functional, but it should also be entertaining for the user and intuitive to interact with.   
-<br>
-
-<h3>1.2 Game Play Explanation</h3>
-This is where the game play explanation will go. 
-
-<a name="feat"/> <h2>2. Main Features</h2>
-
-* RTS: Real-Time Strategy
-* 2D Top-Down-Real
-* Base Management
-* Finite World
-* Goal => Survive as long as possible
-* Persistent Multiplayer
-* Bases/Buildings
-* Collectible Resources
-* User Interface
-* Menu System
-
-<a name="feat"/> <h2>3. Additional Features</h2>
-
-* Random Events- Good and Bad
-* Database
-* Procedural Map Generation
-* Weather
-* Research Tree
-* Day and Night Cycle 
-* Enemy AI
-
-## Technology Stack
-## Game Development Platform: Unity
-## Language: C#
-## IDE: Visual Studio
-## Software Development Platform: GitHub
-## Communication: Discord
-
-
