@@ -48,7 +48,7 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_2_1"></a>
 ## 2.1. Product Components
-#### <a name="feat"/> 2. Main Features
+#### <a name="feat"/> 2.1.1. Main Features
 * RTS: Real-Time Strategy
 * 2D Top-Down-Real
 * Base Management
@@ -60,7 +60,7 @@ The development diagrams section will depict any diagrams used for development t
 * User Interface
 * Menu System
 
-#### <a name="feat"/> 3. Additional Features
+#### <a name="feat"/> 2.1.2. Additional Features
 * Random Events- Good and Bad
 * Database
 * Procedural Map Generation
