@@ -103,7 +103,7 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_5_1"></a>
 ## 5.1. Use Case
-![Case Diagram][[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/RTS%20Case%20Diagram.png]]
+[[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/RTS%20Case%20Diagram.png]]
 <a name="toc_5_2"></a>
 ## 5.2. Activity
 <a name="toc_5_3"></a>
