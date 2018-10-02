@@ -47,7 +47,7 @@ The development diagrams section will depict any diagrams used for development t
 # 2. Description
 
 <a name="toc_2_1"></a>
-# 2.1. Product Components
+## 2.1. Product Components
 #### <a name="feat"/> 2. Main Features
 * RTS: Real-Time Strategy
 * 2D Top-Down-Real
