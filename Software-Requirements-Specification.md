@@ -79,6 +79,8 @@ The development diagrams section will depict any diagrams used for development t
 ## 5.2. Activity
 <a name="toc_5_3"></a>
 ## 5.3. Wireframe
+[[https://github.com/username/repository/blob/master/postApocalypticRTS/gameScreen.PNG|alt=gameScreen]]
+    
 
 
 
