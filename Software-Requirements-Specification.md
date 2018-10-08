@@ -195,13 +195,13 @@ Mouse selection controls
 Unit commands
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_: FR3, FR4, FR5, FR6
+* _Dependency_: FR3, FR4, FR5, FR7
 
 **ID:FR9**<br>
 Building commands
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  FR3, FR4, FR5, FR6  
+* _Dependency_:  FR3, FR4, FR5, FR7 
 
 **ID:FR10**<br>
 Environment Map 
