@@ -91,7 +91,7 @@ There is only one type of user (Player) for this application and they may only i
 Main window 
 * _Description:_ Given that a user has downloaded and launched the application, a window will be displayed to the user.
 * _Rational_: In order for the user to interact with the application.
-* _Dependency_: NA
+* _Dependency_: NONE
 
 **ID:UIR2**<br>
 Title screen/Server login screen 
@@ -149,6 +149,12 @@ Exit game
 
 <a name="toc_3_2"></a>
 ## 3.2. Functional Requirements
+**ID:FR1**<br>
+Download desktop application 
+* _Description:_ The user should be able to download the game from a direct download link.
+* _Rational_: In order for the user to download software
+* _Dependency_: NONE
+
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
