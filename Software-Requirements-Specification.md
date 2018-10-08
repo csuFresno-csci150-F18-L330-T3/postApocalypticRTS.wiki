@@ -95,19 +95,19 @@ Main window
 
 **ID:UIR2**<br>
 Title screen/Server login screen 
-* _Description:_ Given that a user has launched the application and is on the main window, the main window will display the game title and connection options for joining a server
-* _Rational_: In order for the user connect to a server.
+* _Description:_ Given that a user has launched the application and is on the main window, the main window will display the game title and connection options for joining/hosting a server
+* _Rational_: In order for the user connect/host a server.
 * _Dependency_: UIR1
 
 **ID:UIR3**<br>
 Server login screen status
-* _Description:_ Given that a user has attempted to connect to a server, a success or error login window will be displayed. 
-* _Rational_: In order to alert the user to server login attempt status.
+* _Description:_ Given that a user has attempted to connect/host a server, a success or error login window will be displayed. 
+* _Rational_: In order to alert the user to server connection attempt status.
 * _Dependency_: UIR2
 
 **ID:UIR4**<br>
 Game Screen
-* _Description:_ Given that a user has successfully connected to a server, the game screen will be displayed
+* _Description:_ Given that a user has successfully connected/hosted a server, the game screen will be displayed
 * _Rational_: In order for the user to play the game.
 * _Dependency_: UIR3
 
@@ -157,13 +157,13 @@ Download desktop application
 
 **ID:FR2**<br>
 Server connect
-* _Description:_ Given that a user has downloaded the software, the user should be able to connect to a server. The user must enter the IP address and port number. 
-* _Rational_: In order for the user to download software
+* _Description:_ Given that a user has downloaded the software, the user should be able to connect/host a server. The user must enter the IP address and port number. 
+* _Rational_: In order for the user to connect/host a server
 * _Dependency_: FR1
 
 **ID:FR3**<br>
 Play game
-* _Description:_ Given that a user has successfully connected to a server, the user should be able to play the game. 
+* _Description:_ Given that a user has successfully connected/hosted a server, the user should be able to play the game. 
 * _Rational_: In order for the user to interact the game
 * _Dependency_: FR2
 
