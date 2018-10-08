@@ -48,19 +48,19 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_2_1"></a>
 ## 2.1. Product Components
-#### <a name="feat"/> 2.1.1. Main Features
+#### <a name="feat"/> 2.1.1 Main Features
 * RTS: Real-Time Strategy
-* 2D Top-Down-Real
+* 2D Top-Down-Real 
 * Base Management
 * Finite World
 * Goal => Survive as long as possible
-* Persistent Multiplayer
+* Persistent (Continuous) Multiplayer 
 * Bases/Buildings
-* Collectible Resources
+* Collectible Resources for Unit and Building Construction 
 * User Interface
 * Menu System
 
-#### <a name="feat"/> 2.1.2. Additional Features
+#### <a name="feat"/> 2.1.2 Additional Features
 * Random Events- Good and Bad
 * Database
 * Procedural Map Generation
@@ -71,6 +71,8 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_2_2"></a>
 ## 2.2. Users
+There is only one type of user (Player) for this application and they may only interact with the desktop application to play the game. Users will be able to play the game and connect to their server of choice.  There will be no user account creation due to the ability for users to connect directly to servers. User interaction will be handled by the local server assuming the players are connected to the same server. 
+   
 <a name="toc_2_3"></a>
 ## 2.3. Technology Stack
 * #### Game Development Platform: Unity
