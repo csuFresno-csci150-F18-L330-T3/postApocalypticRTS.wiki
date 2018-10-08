@@ -87,14 +87,96 @@ There is only one type of user (Player) for this application and they may only i
 
 <a name="toc_3_1"></a>
 ## 3.1. UI Requirements
-**ID:UIR1**
-Main window/Server 
+**ID:UIR1**<br>
+Main window 
+* _Description:_ Given that a user has downloaded and launched the application, a window will be displayed to the user.
+* _Rational_: In order for the user to interact with the application.
+* _Dependency_: NA
+
+**ID:UIR2**<br>
+Title screen/Server login screen 
+* _Description:_ Given that a user has launched the application and is on the main window, the main window will display the game title and connection options for joining a server
+* _Rational_: In order for the user connect to a server.
+* _Dependency_: UIR1
+
+**ID:UIR3**<br>
+Server login screen status
+* _Description:_ Given that a user has attempted to connect to a server, a success or error login window will be displayed. 
+* _Rational_: In order to alert the user to server login attempt status.
+* _Dependency_: UIR2
+
+**ID:UIR4**<br>
+Game Screen
+* _Description:_ Given that a user has successfully connected to a server, the game screen will be displayed
+* _Rational_: In order for the user to play the game.
+* _Dependency_: UIR3
+
+**ID:UIR5**<br>
+In-game menu
+* _Description:_ Given that a user is playing the game, the user will have the option of displaying the in-game menu screen during gameplay.
+* _Rational_: In order for the user to interact with various in-game systems.
+* _Dependency_: UIR4
+
+**ID:UIR6**<br>
+World map
+* _Description:_ Given that a user has opened the in-game menu, the user will have the option of displaying the world map.
+* _Rational_: In order for the user to view the world map for geographical information.
+* _Dependency_: UIR5
+
+**ID:UIR7**<br>
+Unit commands 
+* _Description:_ Given that a user has opened the in-game menu, the user will have the option of displaying unit command options.
+* _Rational_: In order for the user to issue unit commands.
+* _Dependency_: UIR5
+
+**ID:UIR8**<br>
+Building commands 
+* _Description:_ Given that a user has opened the in-game menu, the user will have the option of displaying building command options.
+* _Rational_: In order for the user to issue building commands.
+* _Dependency_: UIR5
+
+**ID:UIR9**<br>
+Research tree 
+* _Description:_ Given that a user has opened the in-game menu, the user will have the option of displaying the research tree.
+* _Rational_: In order for the user to pick research for unit/building upgrades.
+* _Dependency_: UIR5
+
+**ID:UIR10**<br>
+Exit game
+* _Description:_ Given that a user has opened the in-game menu, the user will have the option of exiting the game.
+* _Rational_: In order for the user to exit the game.
+* _Dependency_: UIR5
 
 <a name="toc_3_2"></a>
 ## 3.2. Functional Requirements
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
+**ID:NFR1**<br>
+Research tree
+* _Description:_ Allow the user to pick various unit and building upgrades to increase efficency of these systems ie. more building health or unit damage output. 
+* _Rational_: In order to upgrade units/buildings. 
+
+**ID:NFR2**<br>
+Random events
+* _Description:_ Random events that may benefit or hinder the player in order to adjust difficulty and predictability.
+* _Rational_: In order to enhance gameplay.
+
+**ID:NFR3**<br>
+Procedural map generation
+* _Description:_ Allow the algorithmic generation of maps instead of only having manually generated maps. 
+* _Rational_: In order to enhance map variety.
+
+**ID:NFR4**<br>
+Day and night cycle/Weather system
+* _Description:_ A day and night cycle/weather system to allow various changes and modifications to both in-game systems and graphical elements.  
+* _Rational_: In order to add variety to gameplay mechanics and visuals.
+
+**ID:NFR5**<br>
+Enemy AI
+* _Description:_ Enemies not controlled by any players that will attack all players on the map. 
+* _Rational_: In order to increase difficulty and combat encounters.     
+    
 
 <a name="toc_4"></a>
 # 4. Prioritization
