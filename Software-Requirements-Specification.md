@@ -155,6 +155,18 @@ Download desktop application
 * _Rational_: In order for the user to download software
 * _Dependency_: NONE
 
+**ID:FR2**<br>
+Server connect
+* _Description:_ Given that a user has downloaded the software, the user should be able to connect to a server. The user must enter the IP address and port number. 
+* _Rational_: In order for the user to download software
+* _Dependency_: FR1
+
+**ID:FR3**<br>
+Play game
+* _Description:_ Given that a user has successfully connected to a server, the user should be able to play the game. 
+* _Rational_: In order for the user to interact the game
+* _Dependency_: FR2
+
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
