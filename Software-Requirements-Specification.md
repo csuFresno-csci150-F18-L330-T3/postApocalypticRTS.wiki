@@ -156,7 +156,7 @@ Download desktop application
 * _Dependency_: NONE
 
 **ID:FR2**<br>
-Server connect
+Server connect/host
 * _Description:_ Given that a user has downloaded the software, the user should be able to connect/host a server. The user must enter the IP address and port number. 
 * _Rational_: In order for the user to connect/host a server
 * _Dependency_: FR1
@@ -167,6 +167,59 @@ Play game
 * _Rational_: In order for the user to interact the game
 * _Dependency_: FR2
 
+**ID:FR4**<br>
+In-game menu
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_: FR3
+
+**ID:FR5**<br>
+Camera controls
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_: FR3
+
+**ID:FR6**<br>
+Mouse selection controls
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_: 
+
+**ID:FR7**<br>
+Keyboard controls
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:
+
+**ID:FR8**<br>
+Unit commands
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:  
+
+**ID:FR9**<br>
+Building commands
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:  
+
+**ID:FR10**<br>
+Map
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:  
+
+**ID:FR11**<br>
+Resources
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:  
+
+**ID:FR12**<br>
+Multiplayer
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_:  
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
