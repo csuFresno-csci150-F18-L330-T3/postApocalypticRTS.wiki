@@ -180,16 +180,16 @@ Keyboard controls
 * _Dependency_: FR3
 
 **ID:FR6**<br>
-Mouse selection controls
-* _Description:_ 
-* _Rational_: In order for the user 
-* _Dependency_: FR3
-
-**ID:FR7**<br>
 Camera controls
 * _Description:_ 
 * _Rational_: In order for the user 
 * _Dependency_: FR3, FR5
+
+**ID:FR7**<br>
+Mouse selection controls
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_: FR3
 
 **ID:FR8**<br>
 Unit commands
@@ -213,7 +213,13 @@ Environment Map
 Resources
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_: FR3, FR10
+* _Dependency_: FR10
+
+**ID:FR11**<br>
+World map view
+* _Description:_ 
+* _Rational_: In order for the user 
+* _Dependency_: FR4, FR5, FR10
 
 **ID:FR12**<br>
 Multiplayer
