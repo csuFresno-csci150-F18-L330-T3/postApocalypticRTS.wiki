@@ -87,6 +87,8 @@ There is only one type of user (Player) for this application and they may only i
 
 <a name="toc_3_1"></a>
 ## 3.1. UI Requirements
+**ID:UIR1**
+Main window/Server 
 
 <a name="toc_3_2"></a>
 ## 3.2. Functional Requirements
