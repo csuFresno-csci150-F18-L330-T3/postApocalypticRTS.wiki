@@ -201,6 +201,17 @@ Enemy AI
 
 <a name="toc_4_1"></a>
 ## 4.1. Timeline by Role
+| First Header  | Second Header | Third Header |
+| ------------- | ------------- | -------------|
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+
 
 <a name="toc_5"></a>
 # 5. Diagrams
