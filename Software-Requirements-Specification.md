@@ -174,7 +174,7 @@ In-game menu
 * _Dependency_: FR3
 
 **ID:FR5**<br>
-Camera controls
+Keyboard controls
 * _Description:_ 
 * _Rational_: In order for the user 
 * _Dependency_: FR3
@@ -183,43 +183,43 @@ Camera controls
 Mouse selection controls
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_: 
+* _Dependency_: FR3
 
 **ID:FR7**<br>
-Keyboard controls
+Camera controls
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:
+* _Dependency_: FR3, FR5
 
 **ID:FR8**<br>
 Unit commands
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  
+* _Dependency_: FR3, FR4, FR5, FR6
 
 **ID:FR9**<br>
 Building commands
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  
+* _Dependency_:  FR3, FR4, FR5, FR6  
 
 **ID:FR10**<br>
-Map
+Environment Map 
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  
+* _Dependency_: FR3 
 
 **ID:FR11**<br>
 Resources
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  
+* _Dependency_: FR3, FR10
 
 **ID:FR12**<br>
 Multiplayer
 * _Description:_ 
 * _Rational_: In order for the user 
-* _Dependency_:  
+* _Dependency_: FR2, FR3  
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
