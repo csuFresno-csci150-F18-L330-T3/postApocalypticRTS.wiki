@@ -15,8 +15,7 @@
   * [4.1. Timeline by Role](#toc_4_1)
 * [5. Diagrams](#toc_5)
   * [5.1. Use Case](#toc_5_1)
-  * [5.2. Activity](#toc_5_2)
-  * [5.3. Wireframe](#toc_5_3)
+  * [5.2. Wireframe](#toc_5_2)
 
 <a name="toc_1"></a>
 # 1. Introduction
@@ -275,8 +274,6 @@ Enemy AI
 ## 5.1. Use Case
 [[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/RTS%20Case%20Diagram.png]]
 <a name="toc_5_2"></a>
-## 5.2. Activity
-<a name="toc_5_3"></a>
-## 5.3. Wireframe
+## 5.2. Wireframe
 ![mainScreen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Wireframe%201.0.png)
 [[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/gameScreen.PNG|alt=gameScreen]]
