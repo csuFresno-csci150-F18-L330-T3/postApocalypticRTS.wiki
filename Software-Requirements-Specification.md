@@ -71,7 +71,7 @@ The development diagrams section will depict any diagrams used for development t
 
 <a name="toc_2_2"></a>
 ## 2.2. Users
-There is only one type of user (Player) for this application and they may only interact with the desktop application to play the game. Users will be able to play the game and connect to their server of choice.  There will be no user account creation due to the ability for users to connect directly to servers. User interaction will be handled by the local server assuming the players are connected to the same server. 
+There is only one type of user (Player) for this application and they may only interact with the desktop application to play the game. Users will be able to play the game and connect to their server of choice. There will be no user account creation due to the ability for users to connect directly to servers. User interaction will be handled by the local server assuming the players are connected to the same server. 
    
 <a name="toc_2_3"></a>
 ## 2.3. Technology Stack
@@ -152,80 +152,80 @@ Exit game
 **ID:FR1**<br>
 Download desktop application 
 * _Description:_ The user should be able to download the game from a direct download link.
-* _Rational_: In order for the user to download software
+* _Rational_: In order for the user to download software.
 * _Dependency_: NONE
 
 **ID:FR2**<br>
 Server connect/host
 * _Description:_ Given that a user has downloaded the software, the user should be able to connect/host a server. The user must enter the IP address and port number. 
-* _Rational_: In order for the user to connect/host a server
+* _Rational_: In order for the user to connect/host a server.
 * _Dependency_: FR1
 
 **ID:FR3**<br>
 Play game
 * _Description:_ Given that a user has successfully connected/hosted a server, the user should be able to play the game. 
-* _Rational_: In order for the user to interact the game
+* _Rational_: In order for the user to interact the game.
 * _Dependency_: FR2
 
 **ID:FR4**<br>
 In-game menu
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ Given that a user is playing the game, the user should be able to interact with the in-game menu to give various inputs to control game mechanics. 
+* _Rational_: In order for the user provide inputs for the game.
 * _Dependency_: FR3
 
 **ID:FR5**<br>
 Keyboard controls
-* _Description:_ 
-* _Rational_: In order for the user 
-* _Dependency_: FR3
+* _Description:_ A user should be able to press a keyboard button and have a corresponding action happen ie. M -> Open world map. 
+* _Rational_: In order for the user to quickly navigate menus and provide input for actions. 
+* _Dependency_: FR3, FR4
 
 **ID:FR6**<br>
 Camera controls
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ A user should be able to press the W, A, S, and D key to move the game camera up, left, down, and right respectively. 
+* _Rational_: In order for the user control the camera.
 * _Dependency_: FR3, FR5
 
 **ID:FR7**<br>
 Mouse selection controls
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_  A user should be able to use the mouse cursor to select units/buildings in order to give them commands.
+* _Rational_: In order for the user to select units/buildings.
 * _Dependency_: FR3
 
 **ID:FR8**<br>
 Unit commands
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ A user should be able to command selected units to either move, attack, or gather resources if able. 
+* _Rational_: In order for the user to give units commands.
 * _Dependency_: FR3, FR4, FR5, FR7
 
 **ID:FR9**<br>
 Building commands
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ A user should be able to command selected building to either create unit, upgrade building, or create building. 
+* _Rational_: In order for the user to give a building commands. 
 * _Dependency_:  FR3, FR4, FR5, FR7 
 
 **ID:FR10**<br>
 Environment Map 
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ The game map that will contain the players units/buildings and resource nodes. The game map will be manually created and have various player spawn points and resource nodes located throughout it.   
+* _Rational_: In order for the user to have a visual representation of the map and elements located on it. 
 * _Dependency_: FR3 
 
 **ID:FR11**<br>
 Resources
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ Resource nodes will be located on the environment map. They will be able to be collected by a players units. A player may also take another players resources if they destroy their base by attacking it with units. Resources will be used to create additional units/buildings and upgrade said units/buildings.  
+* _Rational_: In order for the user create units/buildings and upgrade them.  
 * _Dependency_: FR10
 
-**ID:FR11**<br>
+**ID:FR12**<br>
 World map view
-* _Description:_ 
-* _Rational_: In order for the user 
+* _Description:_ A user should be able to open the world map to view areas that they have previously explored and see their current position. 
+* _Rational_: In order for the user see position and explored areas.  
 * _Dependency_: FR4, FR5, FR10
 
-**ID:FR12**<br>
+**ID:FR13**<br>
 Multiplayer
-* _Description:_ 
-* _Rational_: In order for the user 
-* _Dependency_: FR2, FR3  
+* _Description:_ The environment map will contain multiple players that are playing on the same server. The players may attack one anothers units/bases for resources.
+* _Rational_: In order for the users to play together.  
+* _Dependency_: FR2, FR3, FR10  
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
