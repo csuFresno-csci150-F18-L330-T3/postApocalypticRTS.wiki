@@ -49,8 +49,7 @@ The development diagrams section will depict any diagrams used for development t
 <a name="toc_2_1"></a>
 ## 2.1. Product Components
 #### <a name="feat"/> 2.1.1 Main Features
-* RTS: Real-Time Strategy
-* 2D Top-Down-Real 
+* Top-Down 2D Real-Time Strategy Game
 * Base Management
 * Finite World
 * Goal => Survive as long as possible
@@ -259,18 +258,15 @@ Enemy AI
 # 4. Prioritization
 
 <a name="toc_4_1"></a>
-## 4.1. Timeline by Role
-| First Header  | Second Header | Third Header |
+## 4.1. Milestone 1
+| Goal  | Description | Lead Team Member |
 | ------------- | ------------- | -------------|
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-
+| Environment Map | Map to play on  | Freddie Walls |
+| Basic User I/O | Inputs | Everyone |
+| Camera Control  | WASD  | Jace Black |
+| Unit Movement Control  | Point and Click   | Steven Ramos |
+| Create Building | Place a base building  | Martin Garcia |
+| Sprites         | Graphical elements |  Steven Ramos/Jace Black |
 
 <a name="toc_5"></a>
 # 5. Diagrams
