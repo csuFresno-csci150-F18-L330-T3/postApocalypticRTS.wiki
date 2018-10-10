@@ -272,8 +272,11 @@ Enemy AI
 
 <a name="toc_5_1"></a>
 ## 5.1. Use Case
-[[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/RTS%20Case%20Diagram.png]]
+![Use case](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/RTS%20Case%20Diagram.png)
 <a name="toc_5_2"></a>
 ## 5.2. Wireframe
-![mainScreen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Wireframe%201.0.png)
-[[https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/gameScreen.PNG|alt=gameScreen]]
+![Main Page](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/Wireframe%201.0.png)
+
+![Game Screen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/gameScreen.PNG)
+
+
