@@ -105,7 +105,7 @@ Server login screen status
 
 **ID:UIR4**<br>
 Game Screen
-* _Description:_ Given that a user has successfully connected/hosted a server, the game screen will be displayed
+* _Description:_ Given that a user has successfully connected/hosted a server, the game screen will be displayed.
 * _Rational_: In order for the user to play the game.
 * _Dependency_: UIR3
 
@@ -150,7 +150,7 @@ Exit game
 **ID:FR1**<br>
 Download desktop application 
 * _Description:_ The user should be able to download the game from a direct download link.
-* _Rational_: In order for the user to download software.
+* _Rational_: In order for the user to download the software.
 * _Dependency_: NONE
 
 **ID:FR2**<br>
@@ -179,7 +179,7 @@ Keyboard controls
 
 **ID:FR6**<br>
 Camera controls
-* _Description:_ A user should be able to press the W, A, S, and D key to move the game camera up, left, down, and right respectively. 
+* _Description:_ A user should be able to press the W, A, S, and D keys to move the game camera up, left, down, and right respectively. 
 * _Rational_: In order for the user control the camera.
 * _Dependency_: FR3, FR5
 
