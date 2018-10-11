@@ -214,16 +214,10 @@ Resources
 * _Dependency_: FR10
 
 **ID:FR12**<br>
-World map view
-* _Description:_ A user should be able to open the world map to view areas that they have previously explored and see their current position. 
-* _Rational_: In order for the user see position and explored areas.  
-* _Dependency_: FR4, FR5, FR10
-
-**ID:FR13**<br>
 Multiplayer
 * _Description:_ The environment map will contain multiple players that are playing on the same server. The players may attack one anothers units/bases for resources.
 * _Rational_: In order for the users to play together.  
-* _Dependency_: FR2, FR3, FR10  
+* _Dependency_: FR2, FR3  
 
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
@@ -250,7 +244,13 @@ Day and night cycle/Weather system
 **ID:NFR5**<br>
 Enemy AI
 * _Description:_ Enemies not controlled by any players that will attack all players on the map. 
-* _Rational_: In order to increase difficulty and combat encounters.     
+* _Rational_: In order to increase difficulty and combat encounters.
+
+**ID:NFR6**<br>
+World map view
+* _Description:_ A user should be able to open the world map to view areas that they have previously explored and see their current position. 
+* _Rational_: In order for the user see position and explored areas.  
+* _Dependency_: FR4, FR5, FR10     
     
 
 <a name="toc_4"></a>
