@@ -266,6 +266,7 @@ World map view
 | Unit Movement Control  | Point and Click   | Steven Ramos |
 | Create Building | Place a base building  | Martin Garcia |
 | Sprites         | Graphical elements |  Steven Ramos/Jace Black |
+| Enemy AI      | Enemies to fight players |  Justin Baradin |
 
 <a name="toc_5"></a>
 # 5. Diagrams
