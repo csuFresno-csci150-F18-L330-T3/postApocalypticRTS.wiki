@@ -279,4 +279,7 @@ World map view
 
 ![Game Screen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/gameScreen.PNG)
 
+![Game Screen 2](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/Game%20WireFrame.png)
+
+
 
