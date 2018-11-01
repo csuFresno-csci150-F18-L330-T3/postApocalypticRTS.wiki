@@ -263,7 +263,7 @@ World map view
 | Environment Map | Map to play on  | Freddie Walls |
 | Basic User I/O | Inputs | Everyone |
 | Camera Control  | WASD  | Jace Black |
-| Unit Movement Control  | Point and Click   | Steven Ramos |
+|Units & Unit Movement Control  | Point and Click   | Steven Ramos |
 | Create Building | Place a base building  | Martin Garcia |
 | Sprites         | Graphical elements |  Steven Ramos/Jace Black |
 | Enemy AI      | Enemies to fight players |  Justin Baradin |
