@@ -15,7 +15,8 @@
   * [4.1. Timeline by Role](#toc_4_1)
 * [5. Diagrams](#toc_5)
   * [5.1. Use Case](#toc_5_1)
-  * [5.2. Wireframe](#toc_5_2)
+  * [5.2. Class Diagram](#toc_5_2)
+  * [5.3. Wireframe](#toc_5_3)
 
 <a name="toc_1"></a>
 # 1. Introduction
@@ -273,9 +274,12 @@ World map view
 
 <a name="toc_5_1"></a>
 ## 5.1. Use Case
-![Use case](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/RTS%20Case%20Diagram.png)
+![Use Case](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/RTS%20Case%20Diagram%202.0.png)
 <a name="toc_5_2"></a>
-## 5.2. Wireframe
+## 5.2. Class Diagram
+![Class Diagram](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/ClassDiagram.png)
+<a name="toc_5_3"></a>
+## 5.3. Wireframe
 ![Main Page](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/Wireframe%201.0.png)
 
 ![Game Screen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/gameScreen.PNG)
