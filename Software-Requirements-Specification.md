@@ -274,7 +274,7 @@ World map view
 
 <a name="toc_5_1"></a>
 ## 5.1. Use Case
-![Use Case](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/RTS%20Case%20Diagram%202.0.png)
+![Use Case](https://media.discordapp.net/attachments/363111965326835713/521489504096223263/RTS_thing.png?width=1398&height=865)
 <a name="toc_5_2"></a>
 ## 5.2. Class Diagram
 ![Class Diagram](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/ClassDiagram.png)
