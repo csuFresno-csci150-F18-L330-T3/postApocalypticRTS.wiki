@@ -79,6 +79,7 @@ There is only one type of user (Player) for this application and they may only i
 * #### IDE: Visual Studio
 * #### Software Development Platform: GitHub
 * #### Communication: Discord
+* #### Game Art: Gimp
 
 
 <a name="toc_3"></a>
