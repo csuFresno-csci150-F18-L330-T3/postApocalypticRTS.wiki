@@ -223,9 +223,9 @@ Multiplayer
 <a name="toc_3_3"></a>
 ## 3.3. Non-Functional Requirements
 **ID:NFR1**<br>
-Research tree
-* _Description:_ Allow the user to pick various unit and building upgrades to increase efficency of these systems ie. more building health or unit damage output. 
-* _Rational_: In order to upgrade units/buildings. 
+Frame Rate 
+* _Description:_ Average Frame rate should remain above 15 frames per second.
+* _Rational_: In order to ensure optimal gameplay. 
 
 **ID:NFR2**<br>
 Random events
