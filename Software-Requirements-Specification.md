@@ -244,7 +244,7 @@ Graphics/Animations
 * _Rational_: In order to add variety to the visuals.
 
 **ID:NFR5**<br>
-Sound
+Sound Effects
 * _Description:_ Game should have sound effects to further increase immersion.
 * _Rational_: In order to increase player immersion.
 
