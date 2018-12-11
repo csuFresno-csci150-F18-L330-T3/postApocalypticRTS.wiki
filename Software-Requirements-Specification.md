@@ -16,7 +16,8 @@
 * [5. Diagrams](#toc_5)
   * [5.1. Use Case](#toc_5_1)
   * [5.2. Class Diagram](#toc_5_2)
-  * [5.3. Wireframe](#toc_5_3)
+  * [5.3. Sequence Diagram](#toc_5_3)
+  * [5.4. Wireframe](#toc_5_4)
 
 <a name="toc_1"></a>
 # 1. Introduction
@@ -278,8 +279,12 @@ Soundtrack
 ## 5.2. Class Diagram
 ![Class Diagram](https://cdn.discordapp.com/attachments/353774803511017474/521925006968619012/Group_Project_Class_Diagram.png)
 <a name="toc_5_3"></a>
-## 5.3. Wireframe
+## 5.3 Sequence Diagram
+![Sequence Diagram](https://media.discordapp.net/attachments/350453926102827018/522164361590997052/Sequence_Diagram_1.png)
+<a name="toc_5_4"></a>
+## 5.4. Wireframe
 ![Main Page](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/Wireframe%201.0.png)
+
 
 ![Game Screen](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/gameScreen.PNG)
 
