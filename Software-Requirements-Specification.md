@@ -276,7 +276,7 @@ Soundtrack
 ![Use Case](https://media.discordapp.net/attachments/363111965326835713/521489504096223263/RTS_thing.png?width=1398&height=865)
 <a name="toc_5_2"></a>
 ## 5.2. Class Diagram
-![Class Diagram](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/ClassDiagram.png)
+![Class Diagram](https://cdn.discordapp.com/attachments/353774803511017474/521925006968619012/Group_Project_Class_Diagram.png)
 <a name="toc_5_3"></a>
 ## 5.3. Wireframe
 ![Main Page](https://github.com/csuFresno-csci150-F18-L330-T3/postApocalypticRTS/blob/master/Documentation/Wireframe%201.0.png)
