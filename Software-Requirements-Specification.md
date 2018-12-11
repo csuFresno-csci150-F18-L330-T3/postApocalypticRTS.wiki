@@ -257,7 +257,7 @@ Soundtrack
 # 4. Prioritization
 
 <a name="toc_4_1"></a>
-## 4.1. Milestone 1
+## 4.1. Milestone 2
 | Goal  | Description | Lead Team Member |
 | ------------- | ------------- | -------------|
 | Environment Map | Map to play on  | Freddie Walls |
