@@ -225,35 +225,33 @@ Multiplayer
 ## 3.3. Non-Functional Requirements
 **ID:NFR1**<br>
 Frame Rate 
-* _Description:_ Average Frame rate should remain above 15 frames per second.
+* _Description:_ Average Frame rate should remain above 10 or preferably 20 frames per second.
 * _Rational_: In order to ensure optimal gameplay. 
 
 **ID:NFR2**<br>
-Random events
-* _Description:_ Random events that may benefit or hinder the player in order to adjust difficulty and predictability.
-* _Rational_: In order to enhance gameplay.
+Maintainability
+* _Description:_ Code should be written in a readable manner and oragnized in folders to allow files to be edited with ease. Variables should easily be editable through unity to allow quick updating and editing. Prefabs should be utilized to ensure easy implementation of game objects.  
+* _Rational_: In order to allow easy editing of code and unity systems.
 
 **ID:NFR3**<br>
-Procedural map generation
-* _Description:_ Allow the algorithmic generation of maps instead of only having manually generated maps. 
-* _Rational_: In order to enhance map variety.
+Operating System
+* _Description:_ The game .exe file should properly run on computers that use the Windows 10 operating system. 
+* _Rational_: In order to ensure the game is playable.
 
 **ID:NFR4**<br>
-Day and night cycle/Weather system
-* _Description:_ A day and night cycle/weather system to allow various changes and modifications to both in-game systems and graphical elements.  
-* _Rational_: In order to add variety to gameplay mechanics and visuals.
+Graphics/Animations
+* _Description:_ Game should make use of animations that are enjoyable to watch and enhance immersion. Graphics should also be enjoyable to look at and not overly bright or irritating to the player. Game sprites should be representative of the game objects they are attached to and how they function in the game.  
+* _Rational_: In order to add variety to the visuals.
 
 **ID:NFR5**<br>
-Enemy AI
-* _Description:_ Enemies not controlled by any players that will attack all players on the map. 
-* _Rational_: In order to increase difficulty and combat encounters.
+Sound
+* _Description:_ Game should have sound effects to further increase immersion.
+* _Rational_: In order to increase player immersion.
 
 **ID:NFR6**<br>
-World map view
-* _Description:_ A user should be able to open the world map to view areas that they have previously explored and see their current position. 
+Soundtrack
+* _Description:_ The game should have a background soundtrack to  
 * _Rational_: In order for the user see position and explored areas.  
-* _Dependency_: FR4, FR5, FR10     
-    
 
 <a name="toc_4"></a>
 # 4. Prioritization
